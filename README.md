@@ -10,3 +10,9 @@ Revisão gamificada de Matemática 3 para o ENEM das turmas **M31, M32 e PV** do
 - O progresso fica no navegador do aluno e é enviado ao professor para o ranking da turma.
 
 O site é um único arquivo (`index.html`).
+
+## ENEM por aula (versão em teste)
+
+As mesmas 264 questões oficiais do ENEM, organizadas pelo planejamento do PV (Poliedro): uma fase para cada frente em cada trimestre, com as questões agrupadas pela aula do material em que o conteúdo é trabalhado.
+
+**Acesse:** https://mateusbibiano.github.io/missao-enem-3ano/enem-aulas/
