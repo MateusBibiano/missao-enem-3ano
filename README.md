@@ -13,6 +13,6 @@ O site é um único arquivo (`index.html`).
 
 ## ENEM semana a semana (versão em teste)
 
-As mesmas 264 questões oficiais do ENEM, organizadas semana a semana pelo planejamento do PV (Poliedro): com um seletor de frente no topo da trilha: escolha a Frente 1, 2 ou 3 e siga as semanas dela, com as questões agrupadas pela aula do material.
+As 264 questões oficiais do ENEM numa grade com as 30 semanas do planejamento do PV (Poliedro) e as três frentes. Cada célula é a aula daquela semana, com as questões do ENEM do conteúdo. O aluno entra com nome, turma e PIN e continua de onde parou em qualquer aparelho; o progresso fica na planilha do professor (servidor em `servidor/Code.gs`).
 
 **Acesse:** https://mateusbibiano.github.io/missao-enem-3ano/enem-semanas/
