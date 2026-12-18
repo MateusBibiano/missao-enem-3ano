@@ -11,8 +11,8 @@ Revisão gamificada de Matemática 3 para o ENEM das turmas **M31, M32 e PV** do
 
 O site é um único arquivo (`index.html`).
 
-## ENEM por aula (versão em teste)
+## ENEM semana a semana (versão em teste)
 
-As mesmas 264 questões oficiais do ENEM, organizadas pelo planejamento do PV (Poliedro): uma fase para cada frente em cada trimestre, com as questões agrupadas pela aula do material em que o conteúdo é trabalhado.
+As mesmas 264 questões oficiais do ENEM, organizadas semana a semana pelo planejamento do PV (Poliedro): cada etapa reúne as questões das aulas daquela semana nas três frentes, agrupadas pela aula do material.
 
-**Acesse:** https://mateusbibiano.github.io/missao-enem-3ano/enem-aulas/
+**Acesse:** https://mateusbibiano.github.io/missao-enem-3ano/enem-semanas/
